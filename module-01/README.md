@@ -2,33 +2,33 @@
 
 ## The Last Inhabitant
 
-A science fiction mystery series developed using generative AI.
+I generated ten images in a single Nebius endpoint session. Each scene uses a different prompt, with the same character description, visual style and seed. The green hoodie stays recognizable across the sequence. In scenes 1 and 2, the boy wears his backpack even though the prompts place it beside the bed and on a chair.
 
-### Experiment results
+[Notebook](image-generation/notebooks/homework-1-images.ipynb) · [Storyboard](image-generation/images/storyboard.png) · [Individual frames](image-generation/images/)
 
-- Model: Sana 1.6B
-- GPU: NVIDIA L40S
-- Infrastructure: Nebius Serverless AI
-- Deployment: Endpoint
-- Generated images: 10
-- Median generation time: 3.0887899 seconds
-- Projected cost per image at N = 1000: $0.0007362
+## Storyboard results
 
-The cost projection assumes a single startup and model load, without unnecessary idle time.
+These measurements belong to batch `20261211T234125_460664Z`, generated on 11 December 2026 (UTC). The earlier baseline used different settings. The table reports the ten-scene storyboard only.
 
-The experimental notebook and generated assets will be added to this directory.
+| Measurement | Value |
+| --- | ---: |
+| Model | Sana 1.6B |
+| Modality and execution | Image · Nebius Endpoint |
+| GPU | NVIDIA L40S |
+| Images | 10 at 1024 × 576 px |
+| Seed / inference steps / guidance scale | 7 / 20 / 4.5 |
+| Startup | 130.502262 s |
+| Model load | 48.087616 s |
+| Total generation time for 10 requests | 37.0838 s |
+| **Q6 · Median generation time per image** | **3.37045885 s** |
+| **Q7 · Projected cost per image at N = 1,000** | **USD 0.0007985360** |
+| Projected cost for all 1,000 images | USD 0.798536 |
 
-## Course
+The projection uses the notebook setting of **USD 0.81 per GPU-hour**. It spreads one startup and one model load across 1,000 images, uses the median generation time per image and assumes zero idle time. The actual bill can differ.
 
-Production AI Agents for Generative Media — DataTalksClub.
+The [run record](image-generation/metrics/run_data.json) contains the ten prompts, individual timings and file hashes. The [cost report](image-generation/metrics/metrics-homework-1.json) contains the timing events and projections for 10, 100, 1,000 and 10,000 images.
 
-## Experiment workspaces
+## Experiments
 
-- [Image generation](image-generation/) — completed baseline and planned ten-scene storyboard.
-- [Video generation](video-generation/) — planned experiments; no results yet.
-
-The values above belong to the original ten-image experiment, not a future storyboard or video run.
-
-## Upload guidance
-
-Upload notebooks after reviewing all code and cell outputs for credentials. Save generated media and metrics in the corresponding workspace. Preserve the original measurements when adding new experiments.
+- [Image generation](image-generation/) · Completed. Review the saved results and reproduction notes.
+- [Video generation](video-generation/) · Planned. The next experiment will use storyboard frames as inputs and record video timings and costs separately.
