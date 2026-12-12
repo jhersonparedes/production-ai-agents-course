@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Cloud credentials and local experiment logs
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+*.json.gz
