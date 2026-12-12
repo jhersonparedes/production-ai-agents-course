@@ -1,0 +1,185 @@
+{
+  "project": "The Last Inhabitant",
+  "mode": "Endpoint",
+  "modality": "Image",
+  "gpu": "NVIDIA L40S Intel",
+  "started_utc": "2026-12-11T23:41:25.460664+00:00",
+  "configuration": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+    "variant": "fp16",
+    "width": 1024,
+    "height": 576,
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": "blurry, low quality, distorted anatomy, extra limbs, duplicate protagonist, crowds, text, subtitles, watermark, logo",
+    "seed": 7
+  },
+  "plan": [
+    {
+      "scene": 1,
+      "title": "The Awakening",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, gray backpack beside the bed, sitting on the edge of an unmade bed in a modest modern apartment at dawn, looking confused, soft blue daylight through half-open curtains, silent bedroom, bedside lamp still glowing, medium-wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 2,
+      "title": "The Silence",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, gray backpack on a nearby chair, standing at a large apartment window looking down on a completely empty avenue, stationary cars and illuminated traffic signals below, over-the-shoulder composition, early morning light, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 3,
+      "title": "Empty Hallways",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, walking cautiously through a deserted apartment building corridor, one hand near a closed neighbor's door, ceiling lights still on, long symmetrical hallway, medium-wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 4,
+      "title": "The Deserted City",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, standing in the middle of an empty modern city intersection, abandoned cars, illuminated red traffic lights, wet asphalt, tall buildings, early morning, wide street-level shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 5,
+      "title": "A World Still Running",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, walking slowly down a fully stocked but deserted supermarket aisle, bright fluorescent ceiling lights, intact shelves, empty shopping carts, eye-level wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 6,
+      "title": "No One Answers",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, standing at an empty modern hospital reception desk, unoccupied chairs, illuminated corridor, silent equipment, cool white lighting, wide symmetrical composition, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 7,
+      "title": "The Surveillance Room",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, examining a wall of active security monitors in an unattended control room, screens displaying empty urban streets, dim blue monitor light, over-the-shoulder medium shot, no legible text, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 8,
+      "title": "The Last Sunset",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, standing on a rooftop overlooking a vast deserted city at sunset, windows and streetlights beginning to glow, distant skyline, back view, expansive cinematic wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 9,
+      "title": "Midnight",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, gray backpack beside the sofa, sitting alone on a sofa in his dark apartment at midnight, staring at a suddenly illuminated smartphone with a shocked expression, phone screen facing him, cool light on his face, intimate medium close-up, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    },
+    {
+      "scene": 10,
+      "title": "Not Alone",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, standing beside his apartment window at night, looking across the deserted street toward a single illuminated window containing a distant indistinct human-shaped silhouette, tense over-the-shoulder wide shot, deep blue night lighting, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7
+    }
+  ],
+  "assets": [
+    {
+      "scene": 1,
+      "title": "The Awakening",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, gray backpack beside the bed, sitting on the edge of an unmade bed in a modest modern apartment at dawn, looking confused, soft blue daylight through half-open curtains, silent bedroom, bedside lamp still glowing, medium-wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_01.png",
+      "bytes": 568048,
+      "sha256": "d85008781d20217e73c0c27cb9fd26bbf0a19e59020f6a85ec7818a5cbc8d4a1",
+      "generation_s": 7.124562900000001
+    },
+    {
+      "scene": 2,
+      "title": "The Silence",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, gray backpack on a nearby chair, standing at a large apartment window looking down on a completely empty avenue, stationary cars and illuminated traffic signals below, over-the-shoulder composition, early morning light, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_02.png",
+      "bytes": 704987,
+      "sha256": "869faaaf016bdea66866f71704898e50da36be8bd55f435b7aa854c14537bcd7",
+      "generation_s": 3.404697900000201
+    },
+    {
+      "scene": 3,
+      "title": "Empty Hallways",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, walking cautiously through a deserted apartment building corridor, one hand near a closed neighbor's door, ceiling lights still on, long symmetrical hallway, medium-wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_03.png",
+      "bytes": 678213,
+      "sha256": "da20faaa60106a06fea84add298921508f49a2cd977f8f3cb51336c8dc5ecde3",
+      "generation_s": 3.404192799999919
+    },
+    {
+      "scene": 4,
+      "title": "The Deserted City",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, standing in the middle of an empty modern city intersection, abandoned cars, illuminated red traffic lights, wet asphalt, tall buildings, early morning, wide street-level shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_04.png",
+      "bytes": 616388,
+      "sha256": "9d3cff14ac526333f3477bd7584251ceace41a24b50ed07ea3106ff2090e3443",
+      "generation_s": 3.338682299999846
+    },
+    {
+      "scene": 5,
+      "title": "A World Still Running",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, walking slowly down a fully stocked but deserted supermarket aisle, bright fluorescent ceiling lights, intact shelves, empty shopping carts, eye-level wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_05.png",
+      "bytes": 686844,
+      "sha256": "12884addb06fb51a3be39883af962613da7186b2cb6f2a27714bc68107482524",
+      "generation_s": 3.388180899999952
+    },
+    {
+      "scene": 6,
+      "title": "No One Answers",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, standing at an empty modern hospital reception desk, unoccupied chairs, illuminated corridor, silent equipment, cool white lighting, wide symmetrical composition, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_06.png",
+      "bytes": 617955,
+      "sha256": "85063c39650af62750908875f7677fecd7a71a575bc5e5d9d462fa378748b00b",
+      "generation_s": 3.3705655999999635
+    },
+    {
+      "scene": 7,
+      "title": "The Surveillance Room",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, examining a wall of active security monitors in an unattended control room, screens displaying empty urban streets, dim blue monitor light, over-the-shoulder medium shot, no legible text, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_07.png",
+      "bytes": 665628,
+      "sha256": "6d818815fd5887b1b93d8c8bf9b1f268bb036e76d9c9653fb449e511ea66f75c",
+      "generation_s": 3.370352099999991
+    },
+    {
+      "scene": 8,
+      "title": "The Last Sunset",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie, black jeans, worn gray canvas backpack, standing on a rooftop overlooking a vast deserted city at sunset, windows and streetlights beginning to glow, distant skyline, back view, expansive cinematic wide shot, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_08.png",
+      "bytes": 576202,
+      "sha256": "d87ebba8238879060cc075a83ca96c113bc19b2dcb3ca0ae88d0598038046d7d",
+      "generation_s": 3.214118399999961
+    },
+    {
+      "scene": 9,
+      "title": "Midnight",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, gray backpack beside the sofa, sitting alone on a sofa in his dark apartment at midnight, staring at a suddenly illuminated smartphone with a shocked expression, phone screen facing him, cool light on his face, intimate medium close-up, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_09.png",
+      "bytes": 633495,
+      "sha256": "74babfc5d0257892a997463ebd8c0fc229ed843c98b04c34fe6bf75d68d948bf",
+      "generation_s": 3.3341224000000693
+    },
+    {
+      "scene": 10,
+      "title": "Not Alone",
+      "prompt": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin, dressed in dark forest-green hoodie and black jeans, standing beside his apartment window at night, looking across the deserted street toward a single illuminated window containing a distant indistinct human-shaped silhouette, tense over-the-shoulder wide shot, deep blue night lighting, cinematic live-action science fiction mystery film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, restrained atmospheric tension, 16:9 composition",
+      "seed": 7,
+      "file": "scene_10.png",
+      "bytes": 450001,
+      "sha256": "db10b7dbfe7482cac2d199f1a35f396acc4931eb5a93f2f49bd79137387e3554",
+      "generation_s": 3.134371000000101
+    }
+  ],
+  "status": "complete",
+  "readiness_wait_s": 0.817034700000022,
+  "finished_utc": "2026-12-11T23:42:03.489931+00:00"
+}

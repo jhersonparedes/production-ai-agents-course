@@ -1,0 +1,53 @@
+{
+  "project": "The Last Inhabitant",
+  "batch": "20261211T234125_460664Z",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "NVIDIA L40S Intel",
+  "mode": "Endpoint",
+  "modality": "Image",
+  "parameters": {
+    "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+    "variant": "fp16",
+    "width": 1024,
+    "height": 576,
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "negative_prompt": "blurry, low quality, distorted anatomy, extra limbs, duplicate protagonist, crowds, text, subtitles, watermark, logo",
+    "seed": 7,
+    "size": "1024x576"
+  },
+  "latencies_s": [
+    7.124562900000001,
+    3.404697900000201,
+    3.404192799999919,
+    3.338682299999846,
+    3.388180899999952,
+    3.3705655999999635,
+    3.370352099999991,
+    3.214118399999961,
+    3.3341224000000693,
+    3.134371000000101
+  ],
+  "median_s": 3.3704588499999772,
+  "timing_source": "run_data.json",
+  "log_events_utc": {
+    "provisioning": "2026-12-11 23:38:17.178709884",
+    "loading": "2026-12-11 23:40:27.680971624",
+    "ready": "2026-12-11 23:41:15.768587437"
+  },
+  "startup_s": 130.502262,
+  "load_s": 48.087616,
+  "projected_idle_s": 0,
+  "hourly_rate_usd": 0.81,
+  "hourly_rate_source": "Notebook setting",
+  "costs": {
+    "fixed_run_usd": 0.04018272255,
+    "marginal_compute_usd": 0.0007583532412499949,
+    "projected_compute_usd_per_asset": {
+      "10": 0.004776625496249995,
+      "100": 0.001160180466749995,
+      "1000": 0.000798535963799995,
+      "10000": 0.0007623715135049949
+    }
+  }
+}
