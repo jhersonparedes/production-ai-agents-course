@@ -8,8 +8,6 @@ I generated ten images in a single Nebius endpoint session. Each scene uses a di
 
 ## Storyboard results
 
-These measurements belong to batch `20261211T234125_460664Z`, generated on 11 December 2026 (UTC). The earlier baseline used different settings. The table reports the ten-scene storyboard only.
-
 | Measurement | Value |
 | --- | ---: |
 | Model | Sana 1.6B |
