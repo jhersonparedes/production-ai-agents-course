@@ -21,3 +21,14 @@ The experimental notebook and generated assets will be added to this directory.
 ## Course
 
 Production AI Agents for Generative Media — DataTalksClub.
+
+## Experiment workspaces
+
+- [Image generation](image-generation/) — completed baseline and planned ten-scene storyboard.
+- [Video generation](video-generation/) — planned experiments; no results yet.
+
+The values above belong to the original ten-image experiment, not a future storyboard or video run.
+
+## Upload guidance
+
+Upload notebooks after reviewing all code and cell outputs for credentials. Save generated media and metrics in the corresponding workspace. Preserve the original measurements when adding new experiments.
