@@ -1,0 +1,22 @@
+{
+  "project": "The Last Inhabitant",
+  "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+  "parameters": {
+    "size": "832x480",
+    "num_frames": 160,
+    "fps": 16,
+    "num_inference_steps": 20,
+    "seed": 7
+  },
+  "videos": 10,
+  "median_generation_s": 157.98513765000098,
+  "duration_per_video_s": 10.0,
+  "costs": {
+    "gpu_rate_usd_per_hour": 2.4,
+    "observed_total_usd_approx": 1.37,
+    "observed_usd_per_video_approx": 0.137,
+    "projected_marginal_usd_per_video": 0.10532342510000064,
+    "startup_plus_load_s": null,
+    "projected_usd_per_video_at_1000": null
+  }
+}

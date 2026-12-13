@@ -1,0 +1,83 @@
+{
+  "project": "The Last Inhabitant",
+  "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+  "configuration": {
+    "size": "832x480",
+    "num_frames": 160,
+    "fps": 16,
+    "num_inference_steps": 20,
+    "seed": 7
+  },
+  "assets": [
+    {
+      "scene": 1,
+      "file": "scene_01.mp4",
+      "source": "scene_01.png",
+      "prompt": "He slowly raises his head and looks around. Gentle camera push-in.",
+      "generation_s": 158.1263270999989
+    },
+    {
+      "scene": 2,
+      "file": "scene_02.mp4",
+      "source": "scene_02.png",
+      "prompt": "He watches the empty avenue. Slow camera push toward the window.",
+      "generation_s": 160.02557940000406
+    },
+    {
+      "scene": 3,
+      "file": "scene_03.mp4",
+      "source": "scene_03.png",
+      "prompt": "He takes a cautious step forward. Camera follows slowly.",
+      "generation_s": 157.52966169999854
+    },
+    {
+      "scene": 4,
+      "file": "scene_04.mp4",
+      "source": "scene_04.png",
+      "prompt": "He looks from side to side. Slow cinematic camera pan.",
+      "generation_s": 159.52562110000144
+    },
+    {
+      "scene": 5,
+      "file": "scene_05.mp4",
+      "source": "scene_05.png",
+      "prompt": "He walks slowly past the shelves. Gentle forward tracking shot.",
+      "generation_s": 159.8303558999978
+    },
+    {
+      "scene": 6,
+      "file": "scene_06.mp4",
+      "source": "scene_06.png",
+      "prompt": "He turns his head toward the corridor. Slow camera push-in.",
+      "generation_s": 157.74525500000163
+    },
+    {
+      "scene": 7,
+      "file": "scene_07.mp4",
+      "source": "scene_07.png",
+      "prompt": "He studies the monitors. Subtle screen flicker, slow camera movement.",
+      "generation_s": 157.8154779999968
+    },
+    {
+      "scene": 8,
+      "file": "scene_08.mp4",
+      "source": "scene_08.png",
+      "prompt": "His hoodie moves in the breeze. Slow reveal of the skyline.",
+      "generation_s": 157.6536460999996
+    },
+    {
+      "scene": 9,
+      "file": "scene_09.mp4",
+      "source": "scene_09.png",
+      "prompt": "He looks at his phone, eyes widening slightly. Slow close-up.",
+      "generation_s": 158.80792360000487
+    },
+    {
+      "scene": 10,
+      "file": "scene_10.mp4",
+      "source": "scene_10.png",
+      "prompt": "He stares at the distant window. Slow camera push-in.",
+      "generation_s": 157.84394820000307
+    }
+  ]
+}
