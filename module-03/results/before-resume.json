@@ -1,0 +1,27 @@
+{
+    "k01": {
+        "key": "runs/module-03/last-inhabitant-hw3-v4-04/batch-01/cards/k01/illustration.png",
+        "sha256": "8a98dead28b6af8b04184289fbb3d6c6e7f6d504f4d2a8b8f1b456a86e187f13",
+        "last_modified": "2026-12-21T23:58:59+00:00"
+    },
+    "k02": {
+        "key": "runs/module-03/last-inhabitant-hw3-v4-04/batch-01/cards/k02/illustration.png",
+        "sha256": "a54c4c08b2289ff3b644b60e5e2a326330a7c33d28235e1f583c8069d4d680ed",
+        "last_modified": "2026-12-21T23:59:00+00:00"
+    },
+    "k03": {
+        "key": "runs/module-03/last-inhabitant-hw3-v4-04/batch-01/cards/k03/illustration.png",
+        "sha256": "e6e494b5ade87d21b61ae4ccaa368d4d47dba53535e4e4d769d08b479abd41bc",
+        "last_modified": "2026-12-21T23:59:01+00:00"
+    },
+    "k04": {
+        "key": "runs/module-03/last-inhabitant-hw3-v4-04/batch-01/cards/k04/illustration.png",
+        "sha256": "eb5df735c95951f06ead3c040bcb96c879e07ecf314a23c876d400c65ab7b81c",
+        "last_modified": "2026-12-21T23:59:02+00:00"
+    },
+    "k05": {
+        "key": "runs/module-03/last-inhabitant-hw3-v4-04/batch-01/cards/k05/illustration.png",
+        "sha256": "155ad5b8c896294727f6d5ee4026207f37e45bffa2cd7dbf5a0b5e5fd98d678d",
+        "last_modified": "2026-12-21T23:59:03+00:00"
+    }
+}
