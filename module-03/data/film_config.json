@@ -1,0 +1,254 @@
+{
+    "project": "The Last Inhabitant",
+    "genre": "Psychological horror and science fiction",
+    "language": "es",
+    "character": "A slim teenage boy, 17 years old, messy dark brown hair, brown eyes, youthful face, pale olive skin",
+    "wardrobe": "dark green hoodie, black jeans, worn gray canvas backpack",
+    "style": "cinematic live-action psychological horror and science fiction film still, photorealistic, muted teal and cool gray color palette, naturalistic lighting, realistic urban architecture, subtle film grain, unsettling atmosphere, 16:9 cinematic composition",
+    "negative_prompt": "blurry, low quality, distorted anatomy, extra limbs, duplicate protagonist, crowds, zombies, monsters, destroyed buildings, rural landscapes, dense forest, text, subtitles, watermark, logo",
+    "phone_message": "NO ESTÁS SOLO. PERO NO DEBERÍAS ESTAR AQUÍ.",
+    "scenes": 10,
+    "shots": 50,
+    "records": 200,
+    "prompt_version": "v4",
+    "shot_plan": {
+        "1": [
+            [
+                true,
+                "wide shot of the boy waking up in his bed"
+            ],
+            [
+                true,
+                "medium-wide side view of the boy sitting on the edge of his bed, both feet resting on the bedroom floor, hands resting on his knees, sleepy confused expression, dark wooden headboard, pale bedsheets, soft blue dawn light streaming through a visible bedroom window with partially open curtains"
+            ],
+            [
+                true,
+                "close-up of his sleepy confused expression"
+            ],
+            [
+                false,
+                "detail shot of an illuminated bedside clock"
+            ],
+            [
+                false,
+                "morning light entering through bedroom curtains"
+            ]
+        ],
+        "2": [
+            [
+                true,
+                "boy approaching the apartment window"
+            ],
+            [
+                true,
+                "over-the-shoulder view of the empty avenue"
+            ],
+            [
+                false,
+                "wide elevated view of deserted city streets"
+            ],
+            [
+                false,
+                "stationary cars and illuminated traffic lights"
+            ],
+            [
+                true,
+                "close-up of the boy's concerned expression"
+            ]
+        ],
+        "3": [
+            [
+                true,
+                "boy walking through a deserted apartment corridor"
+            ],
+            [
+                true,
+                "boy knocking on a neighbor's closed door"
+            ],
+            [
+                false,
+                "detail shot of a silent apartment doorway"
+            ],
+            [
+                true,
+                "boy waiting anxiously outside the door"
+            ],
+            [
+                true,
+                "rear view of the boy descending the stairs"
+            ]
+        ],
+        "4": [
+            [
+                false,
+                "wide establishing shot of the deserted city"
+            ],
+            [
+                true,
+                "wide street-level shot of the boy standing in a deserted downtown metropolitan intersection, surrounded by tall concrete buildings and glass skyscrapers, stationary cars, illuminated traffic lights, sidewalks and painted asphalt lane markings"
+            ],
+            [
+                false,
+                "abandoned vehicles beneath active traffic lights"
+            ],
+            [
+                true,
+                "low-angle shot of the boy exploring the avenue"
+            ],
+            [
+                true,
+                "close-up of his increasingly worried expression"
+            ]
+        ],
+        "5": [
+            [
+                true,
+                "boy entering a deserted modern supermarket"
+            ],
+            [
+                false,
+                "wide view of fully stocked empty supermarket aisles"
+            ],
+            [
+                false,
+                "abandoned shopping cart beneath fluorescent lights"
+            ],
+            [
+                true,
+                "boy cautiously exploring the supermarket"
+            ],
+            [
+                true,
+                "close-up of his confused and anxious face"
+            ]
+        ],
+        "6": [
+            [
+                false,
+                "wide view of an empty hospital reception"
+            ],
+            [
+                true,
+                "boy approaching the unattended reception desk"
+            ],
+            [
+                false,
+                "operational medical equipment in an empty room"
+            ],
+            [
+                true,
+                "boy walking through a deserted hospital corridor"
+            ],
+            [
+                true,
+                "close-up of his desperate expression"
+            ]
+        ],
+        "7": [
+            [
+                true,
+                "boy entering a dim security control room"
+            ],
+            [
+                false,
+                "wall of surveillance monitors showing empty streets"
+            ],
+            [
+                true,
+                "boy examining surveillance footage"
+            ],
+            [
+                false,
+                "close-up of a physical CCTV monitor inside a dim security control room, visible black monitor bezel, the screen displays a single fixed security camera feed of an empty urban street, grainy low-resolution black-and-white surveillance footage, a small distant dark human silhouette within the footage, simple screen layout without graphs, editing timelines, complex interfaces or glowing figures"
+            ],
+            [
+                true,
+                "close-up of the boy reacting with sudden fear"
+            ]
+        ],
+        "8": [
+            [
+                false,
+                "panoramic view of a deserted city at sunset"
+            ],
+            [
+                true,
+                "boy standing alone on a rooftop"
+            ],
+            [
+                true,
+                "rear view overlooking the illuminated skyline"
+            ],
+            [
+                false,
+                "city buildings with windows gradually lighting up"
+            ],
+            [
+                true,
+                "close-up of his exhausted melancholic expression"
+            ]
+        ],
+        "9": [
+            [
+                true,
+                "boy sitting alone on a sofa at midnight"
+            ],
+            [
+                false,
+                "illuminated smartphone lying beside the sofa"
+            ],
+            [
+                true,
+                "boy picking up the suddenly illuminated phone"
+            ],
+            [
+                true,
+                "intimate cinematic close-up of the boy holding a smartphone below his face, sitting inside an almost completely dark apartment at midnight, all room lights switched off, the bright smartphone screen is the only significant light source illuminating his face from below, deep black shadows, worried expression, furrowed eyebrows, tense facial muscles, slightly parted lips, anxious eyes staring at the screen, plain unbranded smartphone without visible logos"
+            ],
+            [
+                true,
+                "boy slowly looking toward the apartment window"
+            ]
+        ],
+        "10": [
+            [
+                true,
+                "boy looking through his apartment window at night"
+            ],
+            [
+                false,
+                "distant illuminated window with an obscured human silhouette"
+            ],
+            [
+                false,
+                "mysterious silhouette approaching the light, face concealed"
+            ],
+            [
+                true,
+                "close-up of the boy watching in growing terror"
+            ],
+            [
+                true,
+                "the boy jolts awake in his original bedroom, eyes wide with terror, eyebrows raised, mouth open in shock, disheveled hair, gripping the bedsheets, tense shoulders, leaning forward in panic, dark wooden headboard, pale bedsheets and bedside lamp"
+            ]
+        ]
+    },
+    "variations": [
+        "balanced cinematic composition, natural exposure",
+        "dramatic contrast, carefully controlled shadows",
+        "layered composition with strong visual depth",
+        "subtle atmospheric tension, carefully framed composition"
+    ],
+    "scene_context": {
+        "1": "modest modern apartment bedroom at dawn",
+        "2": "modern residential apartment overlooking an empty city",
+        "3": "deserted modern residential building",
+        "4": "intact deserted metropolitan city, dense urban architecture",
+        "5": "fully operational but deserted modern supermarket",
+        "6": "intact modern hospital without patients or staff",
+        "7": "dim security control room with electronic surveillance equipment",
+        "8": "deserted metropolitan skyline at sunset",
+        "9": "dark modern apartment interior at midnight",
+        "10": "an intact deserted city at night"
+    }
+}
